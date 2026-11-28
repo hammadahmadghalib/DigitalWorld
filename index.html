@@ -1093,9 +1093,7 @@
     <section class="categories-section" id="collections">
         <div class="container">
             <div class="section-header">
-                <span class="category-label" data-category-count="luxury">
-    10 DESIGNS
-</span>
+                <span class="section-label">Curated For You</span>
                 <h2>Explore Our Collections</h2>
                 <p style="color: var(--muted); margin-top: 10px;">Click on a collection to view all 10 designs.</p>
             </div>
@@ -1114,9 +1112,7 @@
                     <h3 class="category-title">Affordable</h3>
                     <div class="category-content">
                         <div class="category-meta"><span class="category-num">02</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
-                        <div class="discover-btn">VIEW COLLECTION <span class="category-label" data-category-count="affordable">
-    10 DESIGNS
-</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
                     </div>
                 </div>
                 <div class="category-card" onclick="openCategoryModal('traditional')">
@@ -1124,9 +1120,7 @@
                     <h3 class="category-title">Traditional</h3>
                     <div class="category-content">
                         <div class="category-meta"><span class="category-num">03</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
-                        <div class="discover-btn">VIEW COLLECTION <span class="category-label" data-category-count="traditional">
-    10 DESIGNS
-</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
                     </div>
                 </div>
                 <div class="category-card" onclick="openCategoryModal('modern')">
@@ -1134,9 +1128,7 @@
                     <h3 class="category-title">Modern</h3>
                     <div class="category-content">
                         <div class="category-meta"><span class="category-num">04</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
-                        <div class="discover-btn">VIEW COLLECTION <span class="category-label" data-category-count="modern">
-    10 DESIGNS
-</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
                     </div>
                 </div>
             </div>
@@ -1379,29 +1371,6 @@
                 {name: "New Luxury Design",price: "PKR 1,000",desc: "Elegant wedding invitation with premium finishing.",img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNy6lS1IRai2QYhUyB66dRr7Nf93xPYfzqWDNAXR4rg&s=10" }
             ]
         };
-
-        // AUTOMATIC CATEGORY DESIGN COUNTS
-function updateCategoryCounts() {
-
-    const countLabels = document.querySelectorAll(
-        "[data-category-count]"
-    );
-
-    countLabels.forEach(label => {
-
-        const categoryKey = label.dataset.categoryCount;
-        const products = catalogData[categoryKey];
-
-        if (!Array.isArray(products)) return;
-
-        const count = products.length;
-
-        label.textContent =
-            `${count} ${count === 1 ? "DESIGN" : "DESIGNS"}`;
-
-    });
-
-}
 
         const WA_NUMBER = "923005050947"; // Your WhatsApp number
 
@@ -1666,12 +1635,8 @@ document.querySelectorAll('.utility-modal').forEach(overlay => {
         });
 
         document.addEventListener('DOMContentLoaded', () => {
-
-    updateCategoryCounts();
-
-    renderTrending();
-
-});
+            renderTrending();
+        });
     </script>
 </body>
 </html>
