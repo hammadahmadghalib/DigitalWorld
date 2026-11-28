@@ -1,0 +1,1590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital World Printing Press | Luxury Wedding Invitations</title>
+    <meta name="description" content="Discover elegant, personalized wedding invitations crafted with care. Order directly via WhatsApp.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        /* =====================================================
+           PREMIUM PINKISH / ROSE GOLD THEME
+        ===================================================== */
+        :root {
+            --ivory: #FCF9F8; /* Soft blush ivory */
+            --white: #FFFFFF;
+            --charcoal: #1F181A; /* Deep plum-black */
+            --rose-gold: #C2848A; /* Premium pinkish gold */
+            --rose-gold-dark: #9E6066;
+            --rose-light: #F4E8E8;
+            --muted: #85797B;
+            --border: #EBE0E1;
+            --wa-green: #25D366;
+            
+            --font-serif: 'Playfair Display', serif;
+            --font-sans: 'Inter', sans-serif;
+            
+            --shadow-sm: 0 4px 12px rgba(31, 24, 26, 0.03);
+            --shadow-md: 0 12px 30px rgba(31, 24, 26, 0.06);
+            --shadow-lg: 0 24px 50px rgba(31, 24, 26, 0.1);
+            --transition: 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: var(--font-sans); background-color: var(--ivory); color: var(--charcoal); line-height: 1.6; overflow-x: hidden; }
+        img { max-width: 100%; display: block; }
+        a { text-decoration: none; color: inherit; }
+
+        h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 500; line-height: 1.2; }
+
+        .section-label { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--rose-gold); margin-bottom: 16px; }
+        .container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+
+        /* Buttons */
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 16px 32px; font-size: 13px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; border-radius: 4px; transition: all var(--transition); cursor: pointer; border: none; }
+        .btn-primary { background-color: var(--charcoal); color: var(--white); }
+        .btn-primary:hover { background-color: var(--rose-gold); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+        .btn-outline { background-color: transparent; color: var(--charcoal); border: 1px solid var(--charcoal); }
+        .btn-outline:hover { background-color: var(--charcoal); color: var(--white); }
+        .btn-wa { background-color: var(--wa-green); color: var(--white); gap: 8px; }
+        .btn-wa:hover { background-color: #1fa851; transform: translateY(-2px); box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2); }
+
+        /* =====================================================
+           PREMIUM HEADER (ROSE GOLD)
+        ===================================================== */
+        .top-bar {
+            background-color: var(--rose-gold);
+            color: var(--white);
+            text-align: center;
+            padding: 10px 0;
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .site-header { position: sticky; top: 0; left: 0; width: 100%; background: rgba(252, 249, 248, 0.95); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-bottom: 1px solid var(--border); z-index: 1000; transition: all var(--transition); }
+        
+        .header-inner { display: flex; align-items: center; justify-content: space-between; height: 90px; }
+        
+        .logo { display: flex; flex-direction: column; align-items: center; }
+        .logo-main { font-family: var(--font-serif); font-size: 28px; font-weight: 600; letter-spacing: 1px; line-height: 1; color: var(--charcoal); }
+        .logo-sub { font-size: 9px; font-weight: 600; letter-spacing: 6px; color: var(--rose-gold-dark); margin-top: 8px; text-transform: uppercase; }
+        
+        .nav-links { display: flex; gap: 45px; }
+        .nav-links a { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; position: relative; padding: 8px 0; transition: color var(--transition); }
+        .nav-links a::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 0; height: 1px; background-color: var(--rose-gold); transition: width var(--transition); }
+        .nav-links a:hover { color: var(--rose-gold-dark); }
+        .nav-links a:hover::after { width: 100%; }
+        
+        .header-actions { display: flex; align-items: center; gap: 24px; }
+        .header-icon { color: var(--charcoal); transition: color var(--transition); }
+        .header-icon:hover { color: var(--rose-gold); }
+        .header-icon svg { width: 20px; height: 20px; stroke-width: 1.5; }
+
+        .btn-header-wa {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--charcoal);
+            color: var(--white);
+            padding: 12px 24px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            border-radius: 2px;
+            transition: background var(--transition);
+        }
+        .btn-header-wa:hover { background: var(--rose-gold); }
+
+        /* =====================================================
+           HERO SECTION
+        ===================================================== */
+        .hero { position: relative; padding: 140px 0 120px; background: radial-gradient(circle at 80% 20%, rgba(194, 132, 138, 0.08) 0%, transparent 40%), radial-gradient(circle at 20% 80%, rgba(194, 132, 138, 0.05) 0%, transparent 40%), var(--ivory); overflow: hidden; }
+        .hero-inner { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 60px; align-items: center; }
+        .hero-content h1 { font-size: clamp(48px, 5vw, 72px); margin-bottom: 24px; letter-spacing: -1px; }
+        .hero-content h1 span { color: var(--rose-gold); font-style: italic; font-weight: 400; }
+        .hero-content p { font-size: 16px; color: var(--muted); max-width: 480px; margin-bottom: 40px; line-height: 1.8; }
+        .hero-actions { display: flex; gap: 16px; }
+        .hero-visual { position: relative; display: flex; justify-content: center; }
+        .hero-image-wrapper { position: relative; width: 100%; max-width: 440px; aspect-ratio: 4/5; border-radius: 8px; padding: 16px; background: var(--white); box-shadow: var(--shadow-lg); border: 1px solid var(--border); }
+        .hero-image-wrapper::before { content: ''; position: absolute; inset: 8px; border: 1px solid rgba(194, 132, 138, 0.3); border-radius: 4px; pointer-events: none; z-index: 2; }
+        .hero-image-wrapper img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+
+        /* =====================================================
+           TRUST STRIP
+        ===================================================== */
+        .trust-strip { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--white); }
+        .trust-grid { display: grid; grid-template-columns: repeat(4, 1fr); padding: 30px 0; }
+        .trust-item { text-align: center; border-right: 1px solid var(--border); }
+        .trust-item:last-child { border-right: none; }
+        .trust-item strong { display: block; font-family: var(--font-serif); font-size: 18px; margin-bottom: 4px; }
+        .trust-item span { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+
+        /* =====================================================
+           PREMIUM CATEGORIES
+        ===================================================== */
+        .categories-section { padding: 120px 0 80px; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 42px; }
+        
+        .category-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+        .category-card { position: relative; display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; text-decoration: none; box-shadow: var(--shadow-sm); transition: all 0.4s ease; height: 100%; cursor: pointer; }
+        .category-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); border-color: var(--rose-gold); }
+        
+        .category-image { position: relative; width: 100%; height: 380px; background-color: var(--charcoal); overflow: hidden; }
+        .category-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s ease; }
+        .category-card:hover .category-image img { transform: scale(1.06); }
+        
+        .category-image::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(31, 24, 26, 0.95) 0%, rgba(31, 24, 26, 0.4) 40%, transparent 100%); pointer-events: none; }
+        .category-image::before { content: ''; position: absolute; inset: 16px; border: 1px solid rgba(194, 132, 138, 0.35); z-index: 2; pointer-events: none; transition: border-color 0.4s ease; }
+        .category-card:hover .category-image::before { border-color: rgba(194, 132, 138, 0.9); }
+        
+        .category-title { position: absolute; top: 300px; left: 24px; right: 24px; z-index: 5; color: var(--white); font-size: 32px; text-shadow: 0 4px 12px rgba(0,0,0,0.6); pointer-events: none; }
+        
+        .category-content { padding: 24px; display: flex; flex-direction: column; flex-grow: 1; background: var(--white); position: relative; z-index: 5; }
+        .category-meta { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+        .category-num { font-size: 11px; font-weight: 600; color: var(--rose-gold); letter-spacing: 1px; }
+        .category-line { width: 20px; height: 1px; background: var(--rose-light); }
+        .category-label { font-size: 9px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; color: var(--muted); }
+        
+        .discover-btn { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 14px 18px; background: var(--ivory); border: 1px solid var(--border); color: var(--charcoal); font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; transition: all 0.3s ease; margin-top: auto; }
+        .discover-btn span { transition: transform 0.3s ease; }
+        .category-card:hover .discover-btn { background: var(--charcoal); border-color: var(--charcoal); color: var(--white); }
+        .category-card:hover .discover-btn span { transform: translateX(4px); }
+
+        /* =====================================================
+           TOP TRENDING & PRODUCT CARDS
+        ===================================================== */
+        .trending-section { padding: 80px 0 120px; background: var(--white); border-top: 1px solid var(--border); }
+        .product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+        
+        .product-card { background: var(--white); border: 1px solid var(--border); border-radius: 6px; overflow: hidden; transition: all var(--transition); display: flex; flex-direction: column; }
+        .product-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); border-color: var(--rose-gold); }
+        .product-image { position: relative; aspect-ratio: 4/5; background: #f0f0f0; overflow: hidden; }
+        .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s ease; }
+        .product-card:hover .product-image img { transform: scale(1.05); }
+        
+        .product-info { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
+        .product-title { font-family: var(--font-serif); font-size: 20px; margin-bottom: 4px; }
+        
+        .product-price-wrap { display: flex; align-items: baseline; gap: 6px; margin-bottom: 12px; flex-wrap: wrap; }
+        .product-price { font-size: 16px; font-weight: 600; color: var(--rose-gold-dark); }
+        .product-unit { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+        
+        .product-desc { font-size: 13px; color: var(--muted); margin-bottom: 20px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .product-actions { margin-top: auto; }
+        .product-actions .btn { width: 100%; padding: 12px; font-size: 11px; }
+
+        /* =====================================================
+           MODAL / POPUP SYSTEM
+        ===================================================== */
+        .modal-overlay { position: fixed; inset: 0; background: rgba(31, 24, 26, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); z-index: 2000; display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1); }
+        .modal-overlay.active { opacity: 1; visibility: visible; }
+        
+        .modal-content { background: var(--ivory); width: 90%; max-width: 1200px; max-height: 90vh; border-radius: 8px; overflow-y: auto; position: relative; padding: 40px; transform: scale(0.95) translateY(20px); transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1); box-shadow: 0 30px 60px rgba(0,0,0,0.3); border: 1px solid var(--rose-light); }
+        .modal-overlay.active .modal-content { transform: scale(1) translateY(0); }
+        
+        .modal-close { position: absolute; top: 20px; right: 24px; background: var(--white); border: 1px solid var(--border); width: 40px; height: 40px; border-radius: 50%; font-size: 20px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.2s; z-index: 10; }
+        .modal-close:hover { background: var(--rose-gold); color: var(--white); transform: rotate(90deg); border-color: var(--rose-gold); }
+        
+        .modal-header { text-align: center; margin-bottom: 40px; }
+        .modal-header h2 { font-size: 36px; margin-bottom: 8px; }
+        .modal-header p { color: var(--muted); font-size: 14px; }
+        
+        .modal-product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        
+        .modal-content::-webkit-scrollbar { width: 8px; }
+        .modal-content::-webkit-scrollbar-track { background: var(--ivory); }
+        .modal-content::-webkit-scrollbar-thumb { background: var(--rose-light); border-radius: 4px; }
+        .modal-content::-webkit-scrollbar-thumb:hover { background: var(--rose-gold); }
+
+        /* =====================================================
+           HOW IT WORKS
+        ===================================================== */
+        .how-it-works { padding: 100px 0; background: var(--white); border-top: 1px solid var(--border); }
+        .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; margin-top: 60px; }
+        .step { text-align: center; position: relative; }
+        .step-num { display: inline-flex; align-items: center; justify-content: center; width: 60px; height: 60px; border-radius: 50%; background: var(--ivory); border: 1px solid var(--rose-gold); font-family: var(--font-serif); font-size: 20px; color: var(--rose-gold); margin-bottom: 24px; }
+        .step h3 { font-size: 22px; margin-bottom: 12px; }
+        .step p { color: var(--muted); font-size: 14px; max-width: 280px; margin: 0 auto; }
+
+        /* =====================================================
+           PREMIUM PINKISH FOOTER
+        ===================================================== */
+        .site-footer { background: #171214; color: #A3A3A3; padding: 100px 0 0; border-top: 1px solid #2A1F23; }
+        
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 60px; margin-bottom: 80px; }
+        
+        .footer-brand .logo-main { color: var(--white); font-size: 32px; letter-spacing: 1px; margin-bottom: 20px; display: block; }
+        .footer-brand p { font-size: 14px; line-height: 1.8; margin-bottom: 30px; max-width: 300px; }
+        
+        .footer-socials { display: flex; gap: 16px; }
+        .footer-socials a { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid #3A2C30; color: var(--white); transition: all var(--transition); }
+        .footer-socials a:hover { background: var(--rose-gold); border-color: var(--rose-gold); transform: translateY(-3px); }
+        .footer-socials svg { width: 16px; height: 16px; fill: currentColor; }
+
+        .footer-title { font-family: var(--font-serif); font-size: 18px; color: var(--white); margin-bottom: 24px; letter-spacing: 0.5px; }
+        .footer-links { display: flex; flex-direction: column; gap: 14px; }
+        .footer-links a { font-size: 14px; transition: color var(--transition); position: relative; display: inline-block; width: fit-content; }
+        .footer-links a::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: var(--rose-gold); transition: width var(--transition); }
+        .footer-links a:hover { color: var(--rose-light); }
+        .footer-links a:hover::after { width: 100%; }
+
+        .footer-contact-item { display: flex; gap: 16px; margin-bottom: 20px; font-size: 14px; }
+        .footer-contact-item svg { width: 20px; height: 20px; stroke: var(--rose-gold); fill: none; stroke-width: 1.5; flex-shrink: 0; }
+        .footer-contact-item div span { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #665A5D; margin-bottom: 4px; }
+
+        .footer-bottom { border-top: 1px solid #2A1F23; padding: 30px 0; display: flex; justify-content: space-between; align-items: center; font-size: 12px; letter-spacing: 0.5px; }
+        .footer-bottom-links { display: flex; gap: 24px; }
+        .footer-bottom-links a:hover { color: var(--white); }
+
+        /* Floating WA */
+        .floating-wa { position: fixed; bottom: 30px; right: 30px; background: var(--wa-green); color: var(--white); width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4); z-index: 999; transition: all var(--transition); animation: pulse 2s infinite; }
+        .floating-wa:hover { transform: scale(1.1); }
+        .floating-wa svg { width: 32px; height: 32px; fill: currentColor; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); } 70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); } 100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); } }
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+        @media (max-width: 1024px) {
+            .hero-inner { grid-template-columns: 1fr; text-align: center; }
+            .hero-content p { margin: 0 auto 40px; }
+            .hero-actions { justify-content: center; }
+            .hero-image-wrapper { margin: 0 auto; max-width: 360px; }
+            .category-grid, .product-grid, .modal-product-grid { grid-template-columns: repeat(3, 1fr); }
+            .category-title { top: 260px; }
+            .modal-content { padding: 30px 20px; }
+            .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+        }
+
+        @media (max-width: 768px) {
+            .top-bar { font-size: 9px; padding: 8px; }
+            .nav-links, .header-actions .btn-header-wa, .header-icon { display: none; }
+            .header-inner { height: 70px; }
+            .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+            .trust-item { border-right: none; }
+            .steps-grid { grid-template-columns: 1fr; gap: 40px; }
+            .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+            .category-grid, .product-grid, .modal-product-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        /* =====================================================
+           MOBILE 2-COLUMN GRID FIX (640px and below)
+        ===================================================== */
+        @media (max-width: 640px) {
+            /* Force 2 columns for products and categories */
+            .category-grid, .product-grid, .modal-product-grid { 
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 12px; /* Reduced gap for mobile */
+            }
+            
+            /* Shrink fonts and padding for Product Cards */
+            .product-info { padding: 12px; }
+            .product-title { font-size: 15px; margin-bottom: 2px; }
+            .product-price-wrap { gap: 4px; margin-bottom: 8px; }
+            .product-price { font-size: 13px; }
+            .product-unit { font-size: 9px; }
+            .product-desc { font-size: 11px; margin-bottom: 12px; -webkit-line-clamp: 2; }
+            
+            /* Shrink WhatsApp Button inside card */
+            .product-actions .btn { 
+                padding: 10px 5px; 
+                font-size: 10px; 
+                letter-spacing: 0.5px;
+            }
+            .product-actions .btn svg { width: 14px; height: 14px; }
+
+            /* Shrink Category Cards */
+            .category-image { height: 220px; }
+            .category-title { top: 160px; font-size: 20px; left: 16px; right: 16px; }
+            .category-content { padding: 14px; }
+            .category-meta { gap: 6px; margin-bottom: 8px; }
+            .category-num { font-size: 9px; }
+            .category-label { font-size: 8px; letter-spacing: 1px; }
+            .discover-btn { padding: 10px; font-size: 8px; letter-spacing: 1px; }
+            
+            /* Modal adjustments */
+            .modal-content { padding: 20px 15px; }
+            .modal-header h2 { font-size: 26px; }
+            .modal-product-grid { gap: 10px; }
+            
+            /* Hero and Footer */
+            .hero-actions { flex-direction: column; }
+            .hero-actions .btn { width: 100%; }
+            .footer-grid { grid-template-columns: 1fr; }
+        }
+        /* =========================================
+   PREMIUM BURGUNDY & CHAMPAGNE FOOTER
+========================================= */
+
+.site-footer {
+    --footer-gold: #D8BC83;
+    --footer-cream: #F5EDE5;
+    --footer-muted: #B9A9A7;
+
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    color: var(--footer-cream);
+    background:
+        radial-gradient(circle at 85% 10%, rgba(216, 188, 131, 0.10), transparent 30%),
+        linear-gradient(135deg, #21151B 0%, #38232C 50%, #21151B 100%);
+    border-top: 1px solid rgba(216, 188, 131, 0.35);
+}
+
+.site-footer::before {
+    content: "";
+    position: absolute;
+    top: -180px;
+    left: -150px;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(216, 188, 131, 0.08);
+    border-radius: 50%;
+    box-shadow: 0 0 0 35px rgba(216, 188, 131, 0.025),
+                0 0 0 70px rgba(216, 188, 131, 0.02);
+    pointer-events: none;
+}
+
+.site-footer .container {
+    position: relative;
+    z-index: 1;
+}
+
+.footer-top-accent {
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #D8BC83,
+        #F3E2B9,
+        #D8BC83,
+        transparent
+    );
+}
+
+/* Intro area */
+
+.footer-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 65px 0 50px;
+    border-bottom: 1px solid rgba(216, 188, 131, 0.18);
+}
+
+.footer-eyebrow {
+    display: inline-block;
+    color: var(--footer-gold);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.footer-intro h2 {
+    color: #FFF9F0;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 12px;
+}
+
+.footer-intro p {
+    max-width: 570px;
+    color: var(--footer-muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.footer-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    flex-shrink: 0;
+    padding: 16px 23px;
+    color: var(--footer-gold);
+    border: 1px solid rgba(216, 188, 131, 0.65);
+    background: rgba(216, 188, 131, 0.06);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+}
+
+.footer-cta:hover {
+    background: var(--footer-gold);
+    color: #24171D;
+    transform: translateY(-3px);
+}
+
+.footer-cta span {
+    font-size: 18px;
+}
+
+/* Main footer columns */
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 50px;
+    padding: 60px 0;
+    margin-bottom: 0;
+}
+
+/* Brand */
+
+.footer-brand-mark {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 22px;
+}
+
+.footer-monogram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--footer-gold);
+    color: var(--footer-gold);
+    font-family: var(--font-serif);
+    font-size: 19px;
+}
+
+.footer-brand-name {
+    display: block;
+    color: #FFF9F0;
+    font-family: var(--font-serif);
+    font-size: 25px;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.footer-brand-tag {
+    display: block;
+    color: var(--footer-gold);
+    font-size: 8px;
+    letter-spacing: 4px;
+    margin-top: 8px;
+}
+
+.footer-brand p {
+    max-width: 300px;
+    color: var(--footer-muted);
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.footer-brand-note {
+    color: var(--footer-gold);
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* Column headings and links */
+
+.footer-title {
+    position: relative;
+    color: #FFF4E8;
+    font-family: var(--font-serif);
+    font-size: 20px;
+    margin-bottom: 28px;
+}
+
+.footer-title::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 1px;
+    margin-top: 12px;
+    background: var(--footer-gold);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links a {
+    width: fit-content;
+    color: var(--footer-muted);
+    font-size: 12px;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--footer-gold);
+    transform: translateX(5px);
+}
+
+/* Contact */
+
+.footer-contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-bottom: 22px;
+    color: var(--footer-muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.footer-contact-item svg {
+    width: 19px;
+    height: 19px;
+    flex-shrink: 0;
+    margin-top: 3px;
+    stroke: var(--footer-gold);
+    fill: none;
+    stroke-width: 1.5;
+}
+
+.footer-contact-item div span {
+    display: block;
+    margin-bottom: 3px;
+    color: var(--footer-gold);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.footer-contact-item a {
+    color: var(--footer-muted);
+    transition: color 0.3s ease;
+}
+
+.footer-contact-item a:hover {
+    color: var(--footer-gold);
+}
+
+/* Bottom bar */
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 0;
+    border-top: 1px solid rgba(216, 188, 131, 0.18);
+    color: #A99796;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+.footer-bottom-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.footer-bottom-links a {
+    color: #B9A9A7;
+    transition: color 0.3s ease;
+}
+
+.footer-bottom-links a:hover {
+    color: var(--footer-gold);
+}
+
+/* Responsive footer */
+
+@media (max-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-intro {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 48px 0 35px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 25px;
+        padding: 45px 0;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-bottom-links {
+        justify-content: center;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-intro h2 {
+        font-size: 29px;
+    }
+
+    .footer-cta {
+        width: 100%;
+    }
+
+    .footer-bottom-links {
+        gap: 13px;
+        font-size: 9px;
+    }
+}
+/* =========================================
+   PREMIUM MOBILE HERO DESIGN
+========================================= */
+
+@media (max-width: 640px) {
+
+    /* Reduce unnecessary hero spacing */
+    .hero {
+        padding: 55px 0 45px;
+    }
+
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        text-align: center;
+    }
+
+    /* Refine mobile headline */
+    .hero-content h1 {
+        font-size: clamp(34px, 9vw, 43px);
+        line-height: 1.12;
+        margin-bottom: 15px;
+        letter-spacing: -0.7px;
+    }
+
+    /* Improve paragraph spacing */
+    .hero-content p {
+        font-size: 12px;
+        line-height: 1.8;
+        margin: 0 auto 23px;
+        max-width: 340px;
+    }
+
+    /* Make action buttons cleaner */
+    .hero-actions {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+        padding: 14px 16px;
+        font-size: 11px;
+    }
+
+    /* Compact landscape hero image */
+    .hero-visual {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .hero-image-wrapper {
+        width: 100%;
+        max-width: 340px;
+        aspect-ratio: 16 / 10;
+        height: auto;
+        padding: 8px;
+        margin: 0 auto;
+        border-radius: 6px;
+    }
+
+    .hero-image-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 55%;
+        border-radius: 3px;
+    }
+
+    /* Refined decorative border */
+    .hero-image-wrapper::before {
+        inset: 8px;
+        border-radius: 3px;
+    }
+}
+/* HEADER ICON BUTTON RESET */
+.header-icon {
+    appearance: none;
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+/* UTILITY POPUPS */
+.utility-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    background: rgba(31, 24, 26, 0.75);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.utility-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.utility-modal-content {
+    width: 100%;
+    max-width: 850px;
+    max-height: 85vh;
+    overflow-y: auto;
+    position: relative;
+    padding: 35px;
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    transform: translateY(15px);
+    transition: transform 0.3s ease;
+}
+
+.utility-modal.active .utility-modal-content {
+    transform: translateY(0);
+}
+
+.utility-close {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    background: white;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.utility-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.utility-heading h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.utility-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: white;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 22px;
+}
+
+.search-input:focus {
+    border-color: var(--rose-gold);
+}
+
+.utility-results {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.utility-message {
+    grid-column: 1 / -1;
+    padding: 25px 10px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.account-content {
+    max-width: 480px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.account-content p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0 25px;
+}
+
+.account-content .btn {
+    width: 100%;
+}
+
+@media (max-width: 640px) {
+    .utility-modal-content {
+        padding: 35px 16px 20px;
+    }
+
+    .utility-heading h2 {
+        font-size: 25px;
+    }
+
+    .utility-results {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+}
+/* =========================================
+   COMPACT MOBILE FOOTER
+========================================= */
+
+@media (max-width: 640px) {
+
+    .site-footer {
+        padding-top: 0;
+    }
+
+    .footer-intro {
+        padding: 38px 0 28px;
+        gap: 20px;
+    }
+
+    .footer-intro h2 {
+        font-size: 25px;
+        margin-bottom: 8px;
+    }
+
+    .footer-intro p {
+        font-size: 12px;
+        line-height: 1.7;
+    }
+
+    .footer-cta {
+        padding: 12px 18px;
+        font-size: 9px;
+    }
+
+    .footer-grid {
+        padding: 35px 0;
+        gap: 27px 20px;
+    }
+
+    .footer-brand-mark {
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+    .footer-monogram {
+        width: 40px;
+        height: 40px;
+        font-size: 16px;
+    }
+
+    .footer-brand-name {
+        font-size: 21px;
+    }
+
+    .footer-brand p {
+        font-size: 12px;
+        line-height: 1.7;
+        margin-bottom: 14px;
+    }
+
+    .footer-brand-note {
+        font-size: 8px;
+    }
+
+    .footer-title {
+        font-size: 17px;
+        margin-bottom: 18px;
+    }
+
+    .footer-title::after {
+        margin-top: 8px;
+        width: 25px;
+    }
+
+    .footer-links {
+        gap: 11px;
+    }
+
+    .footer-links a {
+        font-size: 11px;
+    }
+
+    .footer-contact-item {
+        gap: 10px;
+        margin-bottom: 15px;
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .footer-contact-item svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .footer-contact-item div span {
+        font-size: 8px;
+    }
+
+    .footer-bottom {
+        padding: 17px 0;
+        gap: 10px;
+        font-size: 9px;
+    }
+
+    .footer-bottom-links {
+        gap: 12px;
+        font-size: 9px;
+    }
+}
+    </style>
+</head>
+<body>
+
+    <!-- PREMIUM HEADER -->
+    <div class="top-bar">
+        Complimentary nationwide delivery on bulk orders above 100 pieces
+    </div>
+    
+    <header class="site-header" id="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <span class="logo-main">Digital World</span>
+                <span class="logo-sub">Printing Press</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collections">Collections</a>
+                <a href="#trending">Trending</a>
+                <a href="#how-it-works">Process</a>
+            </nav>
+            
+            <div class="header-actions">
+                <!-- SEARCH BUTTON -->
+<button type="button"
+        class="header-icon"
+        aria-label="Search"
+        onclick="openSearch()">
+
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <circle cx="11" cy="11" r="8"></circle>
+        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+    </svg>
+
+</button>
+
+<!-- ACCOUNT BUTTON -->
+<button type="button"
+        class="header-icon"
+        aria-label="Account"
+        onclick="openAccount()">
+
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+        <circle cx="12" cy="7" r="4"></circle>
+    </svg>
+
+</button>
+                <a href="https://wa.me/923005050947" target="_blank" class="btn-header-wa">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                    Order Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <div class="container hero-inner">
+            <div class="hero-content">
+                <span class="section-label">Elegant · Personalized · Beautiful</span>
+                <h1>Beautiful Invitations <br><span>for Beautiful Beginnings</span></h1>
+                <p>Discover elegant wedding invitation designs created to make your special day unforgettable — crafted with care by Digital World Printing Press.</p>
+                <div class="hero-actions">
+                    <a href="#collections" class="btn btn-primary">Explore Designs</a>
+                    <a href="https://wa.me/923005050947?text=Hi,%20I%20need%20help%20choosing%20an%20invitation%20design." target="_blank" class="btn btn-wa">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                        Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=1000&auto=format&fit=crop" alt="Luxury Wedding Invitation">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip">
+        <div class="container trust-grid">
+            <div class="trust-item"><strong>Premium Quality</strong><span>Curated Designs</span></div>
+            <div class="trust-item"><strong>Pakistan Based</strong><span>Nationwide Delivery</span></div>
+            <div class="trust-item"><strong>WhatsApp Ordering</strong><span>Quick Response</span></div>
+            <div class="trust-item"><strong>Fully Personalized</strong><span>Your Story, Your Style</span></div>
+        </div>
+    </section>
+
+    <!-- PREMIUM CATEGORIES -->
+    <section class="categories-section" id="collections">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Curated For You</span>
+                <h2>Explore Our Collections</h2>
+                <p style="color: var(--muted); margin-top: 10px;">Click on a collection to view all 10 designs.</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category-card" onclick="openCategoryModal('luxury')">
+                    <div class="category-image"><img src="https://images.unsplash.com/photo-1627917686672-57785e887b48?q=80&w=800&auto=format&fit=crop" alt="Luxury Collection"></div>
+                    <h3 class="category-title">Luxury</h3>
+                    <div class="category-content">
+                        <div class="category-meta"><span class="category-num">01</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
+                    </div>
+                </div>
+                <div class="category-card" onclick="openCategoryModal('affordable')">
+                    <div class="category-image"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=800&auto=format&fit=crop" alt="Affordable Collection"></div>
+                    <h3 class="category-title">Affordable</h3>
+                    <div class="category-content">
+                        <div class="category-meta"><span class="category-num">02</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
+                    </div>
+                </div>
+                <div class="category-card" onclick="openCategoryModal('traditional')">
+                    <div class="category-image"><img src="https://images.unsplash.com/photo-1544078751-58fee2d8a03b?q=80&w=800&auto=format&fit=crop" alt="Traditional Collection"></div>
+                    <h3 class="category-title">Traditional</h3>
+                    <div class="category-content">
+                        <div class="category-meta"><span class="category-num">03</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
+                    </div>
+                </div>
+                <div class="category-card" onclick="openCategoryModal('modern')">
+                    <div class="category-image"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=800&auto=format&fit=crop" alt="Modern Collection"></div>
+                    <h3 class="category-title">Modern</h3>
+                    <div class="category-content">
+                        <div class="category-meta"><span class="category-num">04</span><span class="category-line"></span><span class="category-label">10 DESIGNS</span></div>
+                        <div class="discover-btn">VIEW COLLECTION <span>→</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOP TRENDING SECTION (12 CARDS) -->
+    <section class="trending-section" id="trending">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Trending Now</span>
+                <h2>Top Selling Invitations</h2>
+            </div>
+            <div class="product-grid" id="trending-grid">
+                <!-- Populated by JS with 12 cards -->
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Simple Process</span>
+                <h2>From Design to Celebration</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step"><div class="step-num">01</div><h3>Discover</h3><p>Browse collections and find an invitation that perfectly matches your wedding style.</p></div>
+                <div class="step"><div class="step-num">02</div><h3>WhatsApp Us</h3><p>Click the WhatsApp button on your favorite design to send us your details instantly.</p></div>
+                <div class="step"><div class="step-num">03</div><h3>We Create</h3><p>Our team contacts you to finalize the personalization and handles the printing process.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREMIUM FOOTER -->
+    <footer class="site-footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                
+                <div class="footer-brand">
+                    <span class="logo-main">Digital World</span>
+                    <p>Elegant wedding invitations designed for beautiful beginnings. Crafted in Pakistan with precision and delivered with care since 2014.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                        </a>
+                        <a href="#" aria-label="Pinterest">
+                            <svg viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Explore</h4>
+                    <div class="footer-links">
+                        <a href="#collections">Luxury Collection</a>
+                        <a href="#collections">Modern Collection</a>
+                        <a href="#collections">Traditional Collection</a>
+                        <a href="#collections">Affordable Collection</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Information</h4>
+                    <div class="footer-links">
+                        <a href="#how-it-works">How It Works</a>
+                        <a href="#">Delivery & Returns</a>
+                        <a href="#">Terms & Conditions</a>
+                        <a href="#">Privacy Policy</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Get in Touch</h4>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <div>
+                            <span>Address</span>
+                            Main Khanna Road, Rawalpindi, Pakistan
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <div>
+                            <span>Phone</span>
+                            +92 300 505 0947
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Digital World Printing Press. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Sitemap</a>
+                    <a href="#">Privacy</a>
+                    <a href="#home">Back to top ↑</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/923005050947?text=Hi%20Digital%20World,%20I%20have%20a%20question%20about%20your%20wedding%20invitations." target="_blank" class="floating-wa">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+<!-- SEARCH POPUP -->
+<div class="utility-modal" id="searchModal">
+
+    <div class="utility-modal-content">
+
+        <button class="utility-close"
+                onclick="closeUtilityModal('searchModal')">
+            &times;
+        </button>
+
+        <div class="utility-heading">
+            <span class="section-label">Find Your Perfect Design</span>
+            <h2>Search Invitations</h2>
+            <p>Discover designs from all our collections.</p>
+        </div>
+
+        <input
+            type="search"
+            id="siteSearchInput"
+            class="search-input"
+            placeholder="Search by design name or category..."
+            oninput="searchProducts(this.value)"
+        >
+
+        <div class="utility-results" id="searchResults">
+            <p class="utility-message">
+                Start typing to explore our invitation designs.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ACCOUNT POPUP -->
+<div class="utility-modal" id="accountModal">
+
+    <div class="utility-modal-content">
+
+        <button class="utility-close"
+                onclick="closeUtilityModal('accountModal')">
+            &times;
+        </button>
+
+        <div class="account-content">
+
+            <span class="section-label">Digital World Printing Press</span>
+
+            <h2>Welcome to Digital World</h2>
+
+            <p>
+                Need assistance with your invitation designs,
+                customization, or an existing order?
+                Our team is available to help you personally.
+            </p>
+
+            <a href="https://wa.me/923005050947"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-wa">
+
+                Contact Us on WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+    <!-- MODAL / POPUP SYSTEM -->
+    <div class="modal-overlay" id="categoryModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <div class="modal-header">
+                <h2 id="modal-title">Luxury Collection</h2>
+                <p id="modal-desc">Browse all 10 premium designs in this category.</p>
+            </div>
+            <div class="modal-product-grid" id="modal-grid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================
+         JAVASCRIPT (Data + Rendering Logic)
+    ====================================================== -->
+    <script>
+        // Note: I replaced the Royal Gold image with an actual wedding invite placeholder. 
+        // You can swap these URLs with your actual product images later.
+        const catalogData = {
+            luxury: [
+                { name: "Royal Gold", price: "PKR 850", desc: "Gold foil stamping on premium black matte.", img: "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=600&auto=format&fit=crop" },
+                { name: "Midnight Velvet", price: "PKR 1,200", desc: "Deep blue velvet touch with silver accents.", img: "https://images.unsplash.com/photo-1627917686672-57785e887b48?q=80&w=600&auto=format&fit=crop" },
+                { name: "Acrylic Clear", price: "PKR 1,500", desc: "Modern transparent acrylic with white ink.", img: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=600&auto=format&fit=crop" },
+                { name: "Golden Mandala", price: "PKR 900", desc: "Intricate traditional mandala on ivory.", img: "https://images.unsplash.com/photo-1544078751-58fee2d8a03b?q=80&w=600&auto=format&fit=crop" },
+                { name: "Ivory Pearl", price: "PKR 750", desc: "Textured ivory paper with pearl finish.", img: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop" },
+                { name: "Royal Maroon", price: "PKR 950", desc: "Deep maroon with gold foil borders.", img: "https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=600&auto=format&fit=crop" },
+                { name: "Laser Cut Gold", price: "PKR 1,100", desc: "Precision laser-cut floral patterns.", img: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=600&auto=format&fit=crop" },
+                { name: "Silk Box Invite", price: "PKR 2,500", desc: "Presented in a luxury silk keepsake box.", img: "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=600&auto=format&fit=crop" },
+                { name: "Regal Scroll", price: "PKR 650", desc: "Classic scroll design with silk ribbon.", img: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=600&auto=format&fit=crop" },
+                { name: "Eternity Gold", price: "PKR 800", desc: "Minimalist gold typography on white.", img: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?q=80&w=600&auto=format&fit=crop" }
+            ],
+            affordable: [
+                { name: "Classic White", price: "PKR 250", desc: "Simple, elegant white card with black text.", img: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop" },
+                { name: "Pastel Floral", price: "PKR 300", desc: "Soft floral watercolor print.", img: "https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=600&auto=format&fit=crop" },
+                { name: "Minimal Kraft", price: "PKR 220", desc: "Eco-friendly kraft paper with modern font.", img: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=600&auto=format&fit=crop" },
+                { name: "Simple Script", price: "PKR 280", desc: "Elegant cursive script on off-white.", img: "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=600&auto=format&fit=crop" },
+                { name: "Geometric Basic", price: "PKR 320", desc: "Modern geometric borders.", img: "https://images.unsplash.com/photo-1544078751-58fee2d8a03b?q=80&w=600&auto=format&fit=crop" },
+                { name: "Rustic Charm", price: "PKR 290", desc: "Burlap texture with twine detail.", img: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=600&auto=format&fit=crop" },
+                { name: "Botanical Line", price: "PKR 310", desc: "Simple leaf line-art design.", img: "https://images.unsplash.com/photo-1627917686672-57785e887b48?q=80&w=600&auto=format&fit=crop" },
+                { name: "Pastel Pink", price: "PKR 260", desc: "Soft pink background with gold text.", img: "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=600&auto=format&fit=crop" },
+                { name: "Charcoal Basic", price: "PKR 270", desc: "Dark grey card with white typography.", img: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=600&auto=format&fit=crop" },
+                { name: "Ocean Blue", price: "PKR 350", desc: "Navy blue with silver foil accents.", img: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?q=80&w=600&auto=format&fit=crop" }
+            ],
+            traditional: [
+                { name: "Red & Gold", price: "PKR 450", desc: "Classic South Asian red and gold.", img: "https://images.unsplash.com/photo-1544078751-58fee2d8a03b?q=80&w=600&auto=format&fit=crop" },
+                { name: "Mandala Print", price: "PKR 500", desc: "Traditional mandala motifs.", img: "https://images.unsplash.com/photo-1627917686672-57785e887b48?q=80&w=600&auto=format&fit=crop" },
+                { name: "Heritage Motif", price: "PKR 480", desc: "Inspired by Mughal architecture.", img: "https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=600&auto=format&fit=crop" },
+                { name: "Golden Paisley", price: "PKR 550", desc: "Intricate gold paisley patterns.", img: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=600&auto=format&fit=crop" },
+                { name: "Deep Maroon", price: "PKR 420", desc: "Rich maroon with gold borders.", img: "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=600&auto=format&fit=crop" },
+                { name: "Royal Peacock", price: "PKR 600", desc: "Peacock motifs on emerald green.", img: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop" },
+                { name: "Elephant Motif", price: "PKR 490", desc: "Auspicious elephant design.", img: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=600&auto=format&fit=crop" },
+                { name: "Diya & Floral", price: "PKR 520", desc: "Traditional diya and floral print.", img: "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=600&auto=format&fit=crop" },
+                { name: "Silk Texture", price: "PKR 650", desc: "Card with silk texture finish.", img: "https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=600&auto=format&fit=crop" },
+                { name: "Temple Art", price: "PKR 580", desc: "South Indian temple art style.", img: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?q=80&w=600&auto=format&fit=crop" }
+            ],
+            modern: [
+                { name: "Minimalist Black", price: "PKR 350", desc: "Stark black and white minimalism.", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4HvDapLqA5seXOFU2A-OKW-rarJ-xCw49uPVNjkCFIA&s=10" },
+                { name: "Geometric Lines", price: "PKR 380", desc: "Gold geometric lines on white.", img: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?q=80&w=600&auto=format&fit=crop" },
+                { name: "Clear Acrylic", price: "PKR 800", desc: "Frosted acrylic with white print.", img: "https://images.unsplash.com/photo-1607190074257-dd4b7af0309f?q=80&w=600&auto=format&fit=crop" },
+                { name: "Bold Typography", price: "PKR 320", desc: "Large modern sans-serif font.", img: "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?q=80&w=600&auto=format&fit=crop" },
+                { name: "Abstract Art", price: "PKR 400", desc: "Abstract watercolor splash.", img: "https://images.unsplash.com/photo-1544078751-58fee2d8a03b?q=80&w=600&auto=format&fit=crop" },
+                { name: "Copper Foil", price: "PKR 450", desc: "Rose gold / copper foil stamping.", img: "https://images.unsplash.com/photo-1627917686672-57785e887b48?q=80&w=600&auto=format&fit=crop" },
+                { name: "Grid Design", price: "PKR 340", desc: "Structured grid layout.", img: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=600&auto=format&fit=crop" },
+                { name: "Negative Space", price: "PKR 360", desc: "Clever use of negative space.", img: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop" },
+                { name: "Monogram Focus", price: "PKR 390", desc: "Large elegant monogram center.", img: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=600&auto=format&fit=crop" },
+                { name: "Neon Accent", price: "PKR 420", desc: "Modern white card with neon color pop.", img: "https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=600&auto=format&fit=crop" },
+                {name: "New Luxury Design",price: "PKR 1,000",desc: "Elegant wedding invitation with premium finishing.",img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyNy6lS1IRai2QYhUyB66dRr7Nf93xPYfzqWDNAXR4rg&s=10" }
+            ]
+        };
+
+        const WA_NUMBER = "923005050947"; // Your WhatsApp number
+
+        
+function getWALink(category, name, price, imgUrl) {
+
+    const text = `Hello Digital World Printing Press,
+
+I would like to enquire about the following wedding invitation design:
+
+*Product:* ${name}
+*Collection:* ${category}
+*Price:* ${price} per piece
+
+*Design Reference:*
+${imgUrl}
+
+Please share the available customization options, minimum order quantity, and delivery details.
+
+Thank you.`;
+
+    return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`;
+}
+
+
+        function createProductCard(category, product) {
+            const waLink = getWALink(category, product.name, product.price, product.img);
+            
+            return `
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="${product.img}" alt="${product.name}" loading="lazy">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">${product.name}</h3>
+                        <div class="product-price-wrap">
+                            <span class="product-price">${product.price}</span>
+                            <span class="product-unit">/ piece</span>
+                        </div>
+                        <p class="product-desc">${product.desc}</p>
+                        <div class="product-actions">
+                            <a href="${waLink}" target="_blank" class="btn btn-wa">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+                                Order
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderTrending() {
+            const trendingGrid = document.getElementById('trending-grid');
+            
+            const trendingItems = [
+                { cat: 'Luxury', data: catalogData.luxury[0] },
+                { cat: 'Affordable', data: catalogData.affordable[0] },
+                { cat: 'Traditional', data: catalogData.traditional[0] },
+                { cat: 'Modern', data: catalogData.modern[0] },
+                
+                { cat: 'Luxury', data: catalogData.luxury[1] },
+                { cat: 'Affordable', data: catalogData.affordable[1] },
+                { cat: 'Traditional', data: catalogData.traditional[1] },
+                { cat: 'Modern', data: catalogData.modern[1] },
+                
+                { cat: 'Luxury', data: catalogData.luxury[2] },
+                { cat: 'Affordable', data: catalogData.affordable[2] },
+                { cat: 'Traditional', data: catalogData.traditional[2] },
+                { cat: 'Modern', data: catalogData.modern[10] }
+            ];
+
+            let html = '';
+            trendingItems.forEach(item => {
+                html += createProductCard(item.cat, item.data);
+            });
+            trendingGrid.innerHTML = html;
+        }
+
+        const modal = document.getElementById('categoryModal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalGrid = document.getElementById('modal-grid');
+
+        function openCategoryModal(categoryKey) {
+            const titleText = categoryKey.charAt(0).toUpperCase() + categoryKey.slice(1) + " Collection";
+            modalTitle.innerText = titleText;
+
+            const products = catalogData[categoryKey];
+            let html = '';
+            products.forEach(product => {
+                html += createProductCard(categoryKey, product);
+            });
+            modalGrid.innerHTML = html;
+
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // OPEN SEARCH
+function openSearch() {
+
+    const searchModal = document.getElementById('searchModal');
+    const searchInput = document.getElementById('siteSearchInput');
+
+    searchModal.classList.add('active');
+
+    document.body.style.overflow = 'hidden';
+
+    searchProducts(searchInput.value);
+
+    searchInput.focus();
+}
+
+
+// SEARCH ALL PRODUCTS
+function searchProducts(query) {
+
+    const results = document.getElementById('searchResults');
+
+    const searchTerm = query.trim().toLowerCase();
+
+    if (!searchTerm) {
+        results.innerHTML = `
+            <p class="utility-message">
+                Start typing to explore our invitation designs.
+            </p>
+        `;
+        return;
+    }
+
+    const matches = [];
+
+    Object.entries(catalogData).forEach(([category, products]) => {
+
+        products.forEach(product => {
+
+            const searchableText = `
+                ${product.name}
+                ${product.desc}
+                ${product.price}
+                ${category}
+            `.toLowerCase();
+
+            if (searchableText.includes(searchTerm)) {
+
+                matches.push({
+                    category: category,
+                    product: product
+                });
+
+            }
+
+        });
+
+    });
+
+    if (matches.length === 0) {
+
+        results.innerHTML = `
+            <p class="utility-message">
+                No matching designs found. Try another search.
+            </p>
+        `;
+
+        return;
+    }
+
+    results.innerHTML = matches.map(item => {
+
+        return createProductCard(item.category, item.product);
+
+    }).join('');
+
+}
+
+
+// OPEN ACCOUNT
+function openAccount() {
+
+    document.getElementById('accountModal')
+        .classList.add('active');
+
+    document.body.style.overflow = 'hidden';
+
+}
+
+
+// CLOSE SEARCH OR ACCOUNT POPUP
+function closeUtilityModal(modalId) {
+
+    document.getElementById(modalId)
+        .classList.remove('active');
+
+    if (!document.querySelector('.utility-modal.active, .modal-overlay.active')) {
+        document.body.style.overflow = '';
+    }
+
+}
+
+
+// CLOSE POPUPS WHEN CLICKING OUTSIDE
+document.querySelectorAll('.utility-modal').forEach(overlay => {
+
+    overlay.addEventListener('click', function(event) {
+
+        if (event.target === overlay) {
+            closeUtilityModal(overlay.id);
+        }
+
+    });
+
+});
+
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            renderTrending();
+        });
+    </script>
+</body>
+</html>
