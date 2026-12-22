@@ -279,7 +279,8 @@
 
         @media (max-width: 768px) {
             .top-bar { font-size: 9px; padding: 8px; }
-            .nav-links, .header-actions .btn-header-wa, .header-icon { display: none; }
+            .nav-links, .header-actions .btn-header-wa { display: none; }
+            .header-actions { gap: 18px; }
             .header-inner { height: 70px; }
             .trust-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
             .trust-item { border-right: none; }
@@ -1017,6 +1018,12 @@
         .info-text { text-align: left; color: var(--muted); font-size: 15px; line-height: 1.8; }
         .info-text h3 { color: var(--charcoal); margin: 22px 0 6px; font-size: 20px; }
         .info-text h3:first-child { margin-top: 0; }
+        .hero-search { display: none; }
+        @media (max-width: 768px) {
+            .hero-search { display: flex; align-items: center; gap: 10px; margin-top: 22px; background: var(--white); border: 1px solid var(--border); border-radius: 999px; padding: 14px 20px; box-shadow: var(--shadow-sm); cursor: pointer; text-align: left; width: 100%; font-family: var(--font-sans); }
+            .hero-search svg { width: 18px; height: 18px; color: var(--rose-gold-dark); flex-shrink: 0; }
+            .hero-search span { color: var(--muted); font-size: 13px; }
+        }
     </style>
 </head>
 <body>
@@ -1090,6 +1097,10 @@
                         Order on WhatsApp
                     </a>
                 </div>
+                <button type="button" class="hero-search" onclick="openSearch()" aria-label="Search designs and services">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    <span>Search designs, business cards, bill books, banners...</span>
+                </button>
             </div>
             <div class="hero-visual">
                 <div class="hero-image-wrapper">
