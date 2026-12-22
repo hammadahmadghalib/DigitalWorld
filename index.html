@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Digital World Printing Press | Luxury Wedding Invitations</title>
-    <meta name="description" content="Discover elegant, personalized wedding invitations crafted with care in Pakistan. Browse Luxury, Affordable, Traditional and Modern collections and order directly via WhatsApp.">
+    <meta name="description" content="Discover elegant, personalized wedding invitations crafted with care in Pakistan. Wedding invitations, business cards, bill books, banners and more — order directly via WhatsApp.">
     <link rel="canonical" href="https://digitalworldprinting.vercel.app/">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231F181A'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23C2848A' text-anchor='middle'%3EDW%3C/text%3E%3C/svg%3E">
     <meta property="og:type" content="website">
@@ -1037,6 +1037,7 @@
                 <a href="#home">Home</a>
                 <a href="#collections">Collections</a>
                 <a href="#trending">Trending</a>
+                <a href="#services">Services</a>
                 <a href="#how-it-works">Process</a>
             </nav>
             
@@ -1166,6 +1167,21 @@
         </div>
     </section>
 
+
+    <!-- PRINTING SERVICES -->
+    <section class="trending-section" id="services" style="background: var(--ivory);">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">More Than Wedding Cards</span>
+                <h2>Our Printing Services</h2>
+                <p style="color: var(--muted); margin-top: 10px;">Business cards, bill books, banners and more — order on WhatsApp, same as our invitations.</p>
+            </div>
+            <div class="product-grid" id="services-grid">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
     <!-- HOW IT WORKS -->
     <section class="how-it-works" id="how-it-works">
         <div class="container">
@@ -1199,6 +1215,7 @@
                         <a href="#collections" onclick="openCategoryModal('modern');return false;">Modern Collection</a>
                         <a href="#collections" onclick="openCategoryModal('traditional');return false;">Traditional Collection</a>
                         <a href="#collections" onclick="openCategoryModal('affordable');return false;">Affordable Collection</a>
+                        <a href="#services">Printing Services</a>
                     </div>
                 </div>
                 
@@ -1739,8 +1756,45 @@ document.querySelectorAll('.utility-modal').forEach(overlay => {
             if (modal.classList.contains('active')) closeModal();
         });
 
+
+        // PRINTING SERVICES
+        const servicesData = [
+            { name: "Business Cards", desc: "Premium visiting cards for shops, offices and professionals.", img: "https://images.pexels.com/photos/4466176/pexels-photo-4466176.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Bill Books", desc: "Bill books, receipt books, cash memo and invoice books with your shop name.", img: "https://images.pexels.com/photos/7688191/pexels-photo-7688191.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Banners & Flex", desc: "Pana flex banners and shop boards for your business and events.", img: "https://images.pexels.com/photos/8655746/pexels-photo-8655746.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Stickers & Labels", desc: "Product labels and stickers for packaging and branding.", img: "https://images.pexels.com/photos/2783837/pexels-photo-2783837.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Flyers & Posters", desc: "Flyers, pamphlets and posters to promote your offers.", img: "https://images.pexels.com/photos/6038718/pexels-photo-6038718.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Menu Cards", desc: "Restaurant and cafe menu cards, designed and printed.", img: "https://images.pexels.com/photos/4255387/pexels-photo-4255387.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Letterheads & Envelopes", desc: "Office letterheads and printed envelopes with your branding.", img: "https://images.pexels.com/photos/8061477/pexels-photo-8061477.jpeg?auto=compress&cs=tinysrgb&w=800" },
+            { name: "Shopping Bags & Boxes", desc: "Printed shopping bags and packaging boxes for your shop.", img: "https://images.pexels.com/photos/6969947/pexels-photo-6969947.jpeg?auto=compress&cs=tinysrgb&w=800" }
+        ];
+
+        function renderServices() {
+            const grid = document.getElementById('services-grid');
+            if (!grid) return;
+            grid.innerHTML = servicesData.map(service => {
+                const text = "Hello Digital World Printing Press,\n\nI would like to enquire about *" + service.name + "* printing.\n\nPlease share the price, minimum quantity and delivery details.\n\nThank you.";
+                const waLink = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
+                return `
+        <div class="product-card">
+            <div class="product-image">
+                <img src="${service.img}" alt="${service.name} printing" loading="lazy"
+                     onerror="this.onerror=null;this.src='https://images.pexels.com/photos/6479559/pexels-photo-6479559.jpeg?auto=compress&cs=tinysrgb&w=800'">
+            </div>
+            <div class="product-info">
+                <h3 class="product-title">${service.name}</h3>
+                <p class="product-desc">${service.desc}</p>
+                <div class="product-actions">
+                    <a href="${waLink}" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Get Quote on WhatsApp</a>
+                </div>
+            </div>
+        </div>`;
+            }).join('');
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
             renderTrending();
+            renderServices();
         });
     </script>
 </body>
