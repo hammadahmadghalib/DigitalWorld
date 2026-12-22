@@ -1278,14 +1278,14 @@
         <div class="utility-heading">
             <span class="section-label">Find Your Perfect Design</span>
             <h2>Search Invitations</h2>
-            <p>Discover designs from all our collections.</p>
+            <p>Search wedding designs and our printing services.</p>
         </div>
 
         <input
             type="search"
             id="siteSearchInput"
             class="search-input"
-            placeholder="Search by design name or category..."
+            placeholder="Search designs, business cards, bill books, banners..."
             oninput="searchProducts(this.value)"
         >
 
@@ -1643,7 +1643,11 @@ function searchProducts(query) {
 
     });
 
-    if (matches.length === 0) {
+    const serviceMatches = servicesData.filter(service =>
+        (service.name + " " + service.desc + " printing service").toLowerCase().includes(searchTerm)
+    );
+
+    if (matches.length === 0 && serviceMatches.length === 0) {
 
         results.innerHTML = `
             <p class="utility-message">
@@ -1654,11 +1658,9 @@ function searchProducts(query) {
         return;
     }
 
-    results.innerHTML = matches.map(item => {
-
-        return createProductCard(item.category, item.product);
-
-    }).join('');
+    results.innerHTML =
+        serviceMatches.map(createServiceCard).join('') +
+        matches.map(item => createProductCard(item.category, item.product)).join('');
 
 }
 
@@ -1773,7 +1775,10 @@ document.querySelectorAll('.utility-modal').forEach(overlay => {
         function renderServices() {
             const grid = document.getElementById('services-grid');
             if (!grid) return;
-            grid.innerHTML = servicesData.map(service => {
+            grid.innerHTML = servicesData.map(createServiceCard).join('');
+        }
+
+        function createServiceCard(service) {
                 const text = "Hello Digital World Printing Press,\n\nI would like to enquire about *" + service.name + "* printing.\n\nPlease share the price, minimum quantity and delivery details.\n\nThank you.";
                 const waLink = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(text);
                 return `
@@ -1790,7 +1795,6 @@ document.querySelectorAll('.utility-modal').forEach(overlay => {
                 </div>
             </div>
         </div>`;
-            }).join('');
         }
 
         document.addEventListener('DOMContentLoaded', () => {
