@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://digitalworldprinting.vercel.app/sitemap.xml
